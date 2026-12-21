@@ -1,0 +1,24 @@
+form {
+    position: absolute;
+    padding: 10px;
+    display: flex;
+    left: 35%;
+    right: 35%;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;    
+}
+
+#form_submit {
+    width: 20%;
+    position: relative;
+    left: 40%;
+}
